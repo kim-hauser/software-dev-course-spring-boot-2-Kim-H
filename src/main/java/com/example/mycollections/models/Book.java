@@ -28,6 +28,6 @@ public class Book extends LibraryItem {
 
     @Override
     public String toString() {
-        return name + " by " + author;
+        return getName() + " by " + author;
     }
 }
